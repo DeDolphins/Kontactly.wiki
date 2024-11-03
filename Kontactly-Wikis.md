@@ -1,6 +1,10 @@
 # Kontactly Wiki 🌐
 
-Welcome to the Kontactly Wiki! This guide is designed to help you understand and utilize Kontactly's powerful features for effective customer engagement. Let’s dive in! 🚀
+![Kontactly Logo](https://github.com/DeDolphins/Kontactly/blob/main/images/Thumbnail.png)
+---
+
+### Welcome to the Kontactly Wiki! 
+This guide is designed to help you understand and utilize Kontactly's powerful features for effective customer engagement. Let’s dive in! 🚀
 
 ---
 
